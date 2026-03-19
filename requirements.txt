@@ -1,0 +1,8 @@
+flask
+torch
+torchvision
+pillow
+numpy
+matplotlib
+opencv-python
+gunicorn
